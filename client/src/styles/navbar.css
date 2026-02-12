@@ -1,0 +1,138 @@
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  left: 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  z-index: 100;
+  box-shadow: 0 8px 24px rgba(102, 126, 234, 0.25);
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+header:hover {
+  box-shadow: 0 12px 32px rgba(102, 126, 234, 0.35);
+}
+
+nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  align-items: center;
+}
+
+.nav-logo a,
+.nav-links a {
+  color: var(--white);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav-logo a:hover {
+  color: #ffe57f;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.nav-links a {
+  font-size: 0.95rem;
+  position: relative;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #ffe57f;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links .btn {
+  color: var(--white);
+  font-size: 0.85rem;
+  padding: 0.6rem 1.2rem;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid var(--white);
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.nav-links .btn:hover {
+  background: var(--white);
+  color: #667eea;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.menu-icons {
+  display: none;
+  z-index: 100;
+  font-size: 1.5rem;
+  position: relative;
+  color: var(--white);
+}
+
+.menu-open,
+.menu-close {
+  position: absolute;
+  color: var(--white);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.menu-open:hover,
+.menu-close:hover {
+  transform: scale(1.1);
+}
+
+@media (max-width: 1300px) {
+  nav {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 950px) {
+  .nav-links {
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    flex-direction: column;
+    transform: translateX(100%);
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    z-index: 20;
+    gap: 3rem;
+    transition: all 0.3s ease;
+  }
+  .nav-active .nav-links {
+    transform: translateX(0%);
+    visibility: visible;
+  }
+  .menu-icons {
+    display: block;
+    position: absolute;
+    top: 33%;
+    right: 7%;
+  }
+}

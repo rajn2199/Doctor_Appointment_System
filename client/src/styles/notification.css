@@ -1,0 +1,69 @@
+@import url(app.css);
+
+.notif-section {
+  min-height: 70vh;
+  justify-content: flex-start;
+  padding: 2rem;
+}
+
+.notif-section h3 {
+  font-size: 1.8rem;
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 2rem;
+}
+
+.disable-btn {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.disable-btn:hover {
+  background-color: rgba(81, 207, 102, 0.4) !important;
+  cursor: not-allowed;
+}
+
+.notification-item {
+  background: var(--white);
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  border-left: 4px solid var(--health-blue);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.notification-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 16px rgba(102, 126, 234, 0.15);
+}
+
+.pagination {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.pagination button {
+  padding: 0.6rem 0.9rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: var(--white);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.2);
+}
+
+.pagination button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.pagination button.active {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}

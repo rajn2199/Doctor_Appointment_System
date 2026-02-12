@@ -1,0 +1,46 @@
+@import url(app.css);
+
+.error {
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f7ff 0%, #e8f4f8 100%);
+  text-align: center;
+}
+
+.error h2 {
+  font-size: 4rem;
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.error p {
+  font-size: 1.2rem;
+  color: var(--light-text-color);
+  margin-bottom: 2rem;
+  max-width: 500px;
+}
+
+.error-btn {
+  padding: 0.9rem 2rem;
+  background: var(--primary-gradient);
+  color: var(--white);
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.error-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 25px rgba(102, 126, 234, 0.4);
+}

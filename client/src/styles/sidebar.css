@@ -1,0 +1,88 @@
+@import url(app.css);
+
+.sidebar-section {
+  background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+  width: 18vw;
+  height: 100vh;
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.25);
+  position: sticky;
+  top: 0;
+  overflow-y: auto;
+  transition: all 0.3s ease;
+}
+
+.sidebar-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 100%;
+  padding: 2rem 0;
+}
+
+.sidebar-container > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.sidebar-container ul > li,
+.logout-container {
+  font-size: 1.1rem;
+  color: var(--white);
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+  padding: 0.8rem 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+}
+
+.sidebar-container ul > li:hover,
+.logout-container:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: translateX(8px);
+}
+
+.sidebar-container a,
+.logout-container p {
+  color: var(--white);
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.sidebar-container a:hover,
+.logout-container p:hover {
+  color: #ffe57f;
+}
+
+@media (max-width: 1126px) {
+  .sidebar-section {
+    width: 22vw;
+  }
+}
+
+@media (max-width: 875px) {
+  .sidebar-section {
+    width: 25vw;
+  }
+}
+
+@media (max-width: 700px) {
+  .sidebar-section {
+    width: 30vw;
+  }
+}
+
+@media (max-width: 537px) {
+  .sidebar-section {
+    width: 40vw;
+  }
+}
+
+@media (max-width: 426px) {
+  .sidebar-section {
+    width: 45vw;
+  }
+}

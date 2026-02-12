@@ -1,0 +1,184 @@
+@import url(app.css);
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.register-section {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f7ff 0%, #e8f4f8 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.register-container {
+  flex-direction: column;
+  gap: 2rem;
+  width: 30%;
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.form-heading {
+  font-size: 2.2rem;
+  font-weight: 700;
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-align: center;
+}
+
+.register-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-input,
+textarea,
+select {
+  font-size: 1rem;
+  background-color: var(--white);
+  padding: 0.95rem 1.5rem;
+  border: 2px solid rgba(102, 126, 234, 0.2);
+  border-radius: 10px;
+  font-family: var(--font-family);
+  transition: all 0.3s ease;
+  color: var(--bold-text-color);
+}
+
+.form-input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--health-blue);
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  background-color: rgba(102, 126, 234, 0.02);
+}
+
+.form-input::placeholder {
+  color: rgba(102, 126, 234, 0.5);
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.login-link {
+  color: var(--health-blue);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.login-link:hover {
+  color: var(--darker-blue);
+}
+
+@media (max-width: 1184px) {
+  .register-container {
+    width: 30%;
+  }
+}
+
+@media (max-width: 1120px) {
+  .register-container {
+    width: 35%;
+  }
+}
+
+@media (max-width: 746px) {
+  .register-container {
+    width: 40%;
+  }
+}
+
+@media (max-width: 600px) {
+  .register-container {
+    width: 60%;
+  }
+}
+
+@media (max-width: 408px) {
+  .register-container {
+    width: 70%;
+  }
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.dropdown-toggle {
+  background-color: var(--white);
+  border: 2px solid rgba(102, 126, 234, 0.2);
+  color: var(--bold-text-color);
+  padding: 0.95rem 1.5rem;
+  cursor: pointer;
+  border-radius: 10px;
+  font-family: var(--font-family);
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.dropdown-toggle:hover {
+  border-color: var(--health-blue);
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background-color: var(--white);
+  min-width: 100%;
+  box-shadow: 0 8px 24px rgba(102, 126, 234, 0.2);
+  z-index: 100;
+  border-radius: 10px;
+  margin-top: 0.5rem;
+  overflow: hidden;
+}
+
+.dropdown-menu.show {
+  display: block;
+  animation: fadeInUp 0.2s ease-out;
+}
+
+.dropdown-item {
+  padding: 12px 1.5rem;
+  text-decoration: none;
+  display: block;
+  color: var(--bold-text-color);
+  transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background: linear-gradient(90deg, rgba(102, 126, 234, 0.1) 0%, transparent 100%);
+  color: var(--health-blue);
+  font-weight: 600;
+}
+
+.error-text {
+  color: #ff6b6b;
+  font-size: 0.8rem;
+  margin-top: -10px;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.error-input {
+  border: 2px solid #ff6b6b !important;
+  background-color: rgba(255, 107, 107, 0.05) !important;
+}
